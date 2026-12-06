@@ -1,0 +1,6 @@
+{
+  "name": "LAST ZONE – BATTLE ROYALE",
+  "description": "A playable 3D Battle Royale survival shooter built with Three.js, WebGL, procedural 3D models, intelligent AI opponents, and Web Audio synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
